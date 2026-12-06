@@ -2,6 +2,8 @@
 
 Simulateur physique interactif 2D inspiré des Dix Anneaux (*Shang-Chi et la Légende des Dix Anneaux*), conçu avec React, TypeScript, Tailwind CSS et **p5.js** (Canvas 2D avec rendu lumineux additif).
 
+**▶ Démo en ligne : https://cedricboucard.github.io/Les-dix-anneaux-/**
+
 ## Fonctionnalités
 
 - **Moteur physique à ressorts (10 anneaux indépendants)** : inertie, vélocité, traînées énergétiques et gravures métalliques animées en perspective elliptique.
