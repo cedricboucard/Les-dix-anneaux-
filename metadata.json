@@ -1,0 +1,6 @@
+{
+  "name": "Les Dix Anneaux — Simulateur Physique",
+  "description": "Simulateur physique interactif en 2D des Dix Anneaux de Shang-Chi avec moteur à ressorts, effets lumineux Canvas p5.js, cibles d'entraînement et suivi des mains par webcam.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
